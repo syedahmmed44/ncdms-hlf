@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import NavBar from "./NavBar";
 
 // Assuming you have images in a folder named `images` inside the `src` directory.
-import lp_11 from "./lp_11.png";
-import lp_10 from "./lp_10.png";
-import lp_12 from "./lp_12.png";
+import lp_11 from "./banner-1.png";
+import lp_10 from "./banner-1.png";
+import lp_12 from "./banner-1.png";
 
 
 

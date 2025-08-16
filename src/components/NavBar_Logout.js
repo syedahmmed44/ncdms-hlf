@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import logo from "./logo_new.jpg";
+import logo from "./logo_new.png";
 
 const NavBar_Logout = () => {
   const navigate = useNavigate();

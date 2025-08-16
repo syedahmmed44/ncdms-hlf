@@ -348,7 +348,7 @@ const PatientRegistry = () => {
             
           <div className="mb-4">
               <label className="block font-bold text-white" htmlFor="password">
-                Password
+                Passphrase
               </label>
               <input
                 id="password"
@@ -358,7 +358,7 @@ const PatientRegistry = () => {
                 className={`mt-2 p-2 w-full text-white bg-gray-700 border border-gray-600 rounded-md hover-bg-gray-800 transition duration-200 ${
                   passwordError && "border-red-500"
                 }`}
-                placeholder="Enter your Password"
+                placeholder="Enter your passphrase"
                 value={password}
                 onChange={handlePasswordChange}
               />
@@ -369,7 +369,7 @@ const PatientRegistry = () => {
             
           <div className="mb-4">
               <label className="block font-bold text-white" htmlFor="confirmPassword">
-                Confirm Password
+                Confirm passphrase
               </label>
               <input
                 id="confirmPassword"
@@ -379,7 +379,7 @@ const PatientRegistry = () => {
                 className={`mt-2 p-2 w-full text-white bg-gray-700 border border-gray-600 rounded-md hover-bg-gray-800 transition duration-200 ${
                   confirmPasswordError && "border-red-500"
                 }`}
-                placeholder="Confirm your Password"
+                placeholder="Confirm your passphrase"
                 value={confirmPassword}
                 onChange={handleConfirmPasswordChange}
               />

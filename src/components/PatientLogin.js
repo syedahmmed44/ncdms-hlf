@@ -93,10 +93,10 @@ const PatientLogin = () => {
           </div>
 
           <div className="flex flex-col w-full mb-4">
-            <label className="mb-2 font-bold">Password</label>
+            <label className="mb-2 font-bold">Passphrase</label>
             <input
               type="password"
-              placeholder="Enter your Password"
+              placeholder="Enter your passphrase"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               className="p-2 w-full text-white bg-gray-700 border border-gray-600 rounded-md hover:bg-gray-800 transition duration-200"

@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import logo from "./logo_new.jpg";
+import logo from "./logo_new.png";
 
 const NavBar = () => {
   const navigate = useNavigate();
@@ -25,7 +25,7 @@ const NavBar = () => {
               className="text-2xl sm:text-3xl lg:text-4xl font-semibold cursor-pointer"
               onClick={() => navigate("/")}
             >
-              Secure Electronic Health Records
+              
             </span>
           </div>
 
